@@ -25,7 +25,7 @@ class ArtistPageController extends ApplicationController {
   function initialize() {
     parent::initialize();
 
-    // change Open Graph object type
+    // change Open Graph object type for pages using this template
     $this->og_set_opt('object_type', 'artist');
 
     // use the headline field for the Open Graph title

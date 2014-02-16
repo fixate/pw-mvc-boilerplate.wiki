@@ -4,7 +4,7 @@ This boilerplate comes baked in with [Open Graph](http://ogp.me/) features. Open
 
 ## Generate Open Graph Tags
 
-Tags are generated via the `$opengraph_meta_tags` helper, placed in [`views/partials/meta.php`](../blob/master/views/partials/meta.php).
+Tags are generated via the `$opengraph_meta_tags` helper, placed in [`views/partials/meta.html.php`](../blob/master/views/partials/meta.php).
 
 ## Open Graph Options
 

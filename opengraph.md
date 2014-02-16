@@ -21,19 +21,17 @@ These can be overridden in any specific view controller using `og_set_opt($tag, 
 ```php
 // artist_page_controller.php
 
-...
+class ArtistPageController extends ApplicationController {
+  function initialize() {
+    parent::initialize();
 
-function initialize() {
-  parent::initialize();
+    // change Open Graph object type
+    $this->og_set_opt('object_type', 'artist');
 
-  // change Open Graph object type
-  $this->og_set_opt('object_type', 'artist');
-
-  // change field from where Open Graph image content is generated
-  $this->og_set_opt('image_get', 'artist_thumbnail');
+    // change field from where Open Graph image content is generated
+    $this->og_set_opt('image_get', 'artist_thumbnail');
+  }
 }
-
-...
 ```
 
 ## Custom Open Graph Tags
@@ -45,22 +43,19 @@ This can be achieved using `og_add_tag($tag, $value)`:
 ```php
 // artist_page_controller.php
 
-...
+class ArtistPageController extends ApplicationController {
+  function initialize() {
+    parent::initialize();
 
-function initialize() {
-  parent::initialize();
+    // add Open Graph tag or the artist's name
+    $this->og_add_tag('artist.name', $this->get_artist_name());
+  }
 
-  // add Open Graph tag for the artist's name
-  $this->og_add_tag('artist.name', $this->get_artist_name());
-  
+  // get the artist's name from the field in the template
+  protected function get_artist_name() {
+    $page = wire('page');
+    return $page->artist_name;
+  }
 }
-
-// get the artist's name from the field in the template
-protected function get_artist_name() {
-  $page = wire('page');
-  return $page->artist_name;
-}
-
-...
 ```
 

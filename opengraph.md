@@ -29,7 +29,7 @@ function initialize() {
   // change Open Graph object type
   $this->og_set_opt('object_type', 'artist');
 
-  // change field where Open Graph image content is generated from
+  // change field from where Open Graph image content is generated
   $this->og_set_opt('image_get', 'artist_thumbnail');
 }
 

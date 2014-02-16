@@ -47,7 +47,7 @@ class ArtistPageController extends ApplicationController {
   function initialize() {
     parent::initialize();
 
-    // add Open Graph tag or the artist's name
+    // add Open Graph tag for the artist's name
     $this->og_add_tag('artist.name', $this->get_artist_name());
   }
 

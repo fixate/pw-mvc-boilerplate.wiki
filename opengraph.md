@@ -28,8 +28,8 @@ class ArtistPageController extends ApplicationController {
     // change Open Graph object type
     $this->og_set_opt('object_type', 'artist');
 
-    // change field in template from where Open Graph image content is generated
-    $this->og_set_opt('image_get', 'artist_thumbnail');
+    // use the headline field for the Open Graph title
+    $this->og_set_opt('title_get', 'headline|title');
   }
 }
 ```

@@ -8,7 +8,7 @@
 - Views
 - Bower Integration
 - SEO
-- OpenGraph Integration
+- [OpenGraph Integration](/opengraph)
 
 ## Structure TODO
 

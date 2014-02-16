@@ -1,6 +1,6 @@
 # OpenGraph Integration
 
-This boilerplate comes baked in with [Open Graph](http://ogp.me/) features. Open Graph implementation can be found in [`controllers/traits/open_graph.php`](../blob/master/controllers/traits/open_graph.php).
+This boilerplate comes baked with [Open Graph](http://ogp.me/) features. Open Graph implementation can be found in [`controllers/traits/open_graph.php`](../blob/master/controllers/traits/open_graph.php).
 
 ## Generate Open Graph Tags
 

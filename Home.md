@@ -2,6 +2,14 @@
 
 ## Overview TODO
 
+## Features TODO
+
+- Controllers
+- Views
+- Bower Integration
+- SEO
+- OpenGraph Integration
+
 ## Structure TODO
 
 - core

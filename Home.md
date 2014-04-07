@@ -4,7 +4,7 @@
 
 ## Features
 
-- Controllers
+- [[Controllers]]
 - Views
 - Bower Integration
 - SEO

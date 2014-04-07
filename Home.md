@@ -4,19 +4,19 @@
 
 ## Features
 
-- [[Controllers]]
-- Views
-- Bower Integration
-- SEO
-- [[OpenGraph Integration|opengraph]]## Overview TODO
+* [[Controllers]]
+* Views
+* Bower Integration
+* SEO
+* [[OpenGraph Integration|opengraph]]## Overview TODO
 
 ## Features TODO
 
-- Controllers
-- Views
-- Bower Integration
-- SEO
-- [[OpenGraph Integration|opengraph]]
+* Controllers
+* Views
+* Bower Integration
+* SEO
+* [[OpenGraph Integration|opengraph]]
 
 
 

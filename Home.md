@@ -5,7 +5,7 @@
 ## Features
 
 * [[Controllers]]
-* Views
-* Bower Integration
-* SEO
+* [[Views]]
+* [[Bower Integration]]
+* [[SEO]]
 * [[OpenGraph Integration|opengraph]]

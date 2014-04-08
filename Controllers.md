@@ -15,7 +15,7 @@ If you used the [yoeman fixate generator](../). Controllers are found at:
 ,,,
 \[project-directory\]/src/site/templates/controllers/
 ,,,
-otherwise the directory would be
+otherwise the directory would be:
 ,,,
 \[your-processwire-install\]/site/templates/controllers/
 ,,,

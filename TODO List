@@ -11,6 +11,8 @@
 
 - core
 - config
+	-boot
+	-env
 - controllers
 - assets
 - views
@@ -20,3 +22,24 @@
 - lib
 
 ## Usage TODO
+
+
+
+The Controller life cycle
+
+	The functions avalible
+	Template => boot
+	    boot => load depencdency's
+	    boot => Load application controller
+	    boot => Run application controller
+	        initialize =initialize traits and any other code required
+	            call helper
+	        index calls functions
+	            call helper
+	            render
+	                before
+	                call
+	                after
+
+
+available functions

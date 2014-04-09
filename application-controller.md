@@ -31,8 +31,15 @@ class ApplicationController extends Controller {
     }
 }
 ```
+Calling this helper function in the view can be done as follow.
 ```html
-
+<ol class="artist-preperation">
+    foreach ($this->get_artist_show_preperation() as $task) {
+        <li>
+            <?= $task ?>
+        </li>
+    }
+</ol>
 ```
 
 This is an example of what can be done in the initialize function. Be carefull of overriding this as it is not actually supposed to be used in a \[Template-name\]_controller.php.

@@ -2,12 +2,11 @@
 Warning! These functions will be overridden by the functions on \[Template-name\]_controller.php. [Read more](/controller-overrides.md) on handeling overrides.
 
 We will be looking at an application controller containing the following code.
-'''php
+```php
+
 //application_controller.php
 
 class ApplicationController extends Controller {
-    private $artist_show_preperation[];
-
     private $artist_show_preperation = [];
 
     function get_artist_show_preperation() {
@@ -18,11 +17,12 @@ class ApplicationController extends Controller {
         $this->artist_show_preperation = $value;
     }
 }
-'''
+
+```
 
 ##Initializer
 According to the lifecyle defined on [[Controllers]] page, the initializer is run first. Here we will be adding a piece of code used by the artist page the view is loaded.
-'''php
+```php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -30,10 +30,10 @@ class ApplicationController extends Controller {
         $this->helper('get_artist_show_preperation');
     }
 }
-'''
-'''html
+```
+```html
 
-'''
+```
 
 This is an example of what can be done in the initialize function. Be carefull of overriding this as it is not actually supposed to be used in a \[Template-name\]_controller.php.
 
@@ -41,7 +41,7 @@ This is an example of what can be done in the initialize function. Be carefull o
 According to the lifecyle defined on [[Controllers]] page, the before is run second. This is the place where any desired functions can be added to run before render is run. Now let us
 
 Lets look at an example for before. We will be creating an array that is a list of jobs before artist can perform for us.
-'''php
+```php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -49,7 +49,7 @@ class ApplicationController extends Controller {
         $this->set_artist_show_preperation("Unload Van", "Setup Equipment", "Soundcheck");
     }
 }
-'''
+```
 
 In the same way we can add a after the show variable.
 
@@ -60,7 +60,7 @@ According to the lifecyle defined on [[Controllers]] page, the index is run thir
 For the application controller the render function is defined in the index. This is the fallback for any page's render function. Therefore you dont need to define a index function for each page's controller.
 
 The function will look as follow by standard.
-'''php
+```php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -69,7 +69,7 @@ class ApplicationController extends Controller {
         return $this->render($this->config->page->template->name);
     }
 }
-'''
+```
 
 ##After
 According to the lifecyle defined on [[Controllers]] page, the after is run last. Here you would not typically define variables or redifine them. As the page has alreddy been output. A good example of code that would run here is javascript that would make a change to the page.

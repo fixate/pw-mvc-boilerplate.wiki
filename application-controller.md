@@ -33,6 +33,10 @@ class ApplicationController extends Controller {
 ```
 Calling this helper function in the view can be done as follow.
 ```html
+<?php
+//show.html.php
+?>
+
 <ol class="artist-preperation">
     foreach ($this->get_artist_show_preperation() as $task) {
         <li>

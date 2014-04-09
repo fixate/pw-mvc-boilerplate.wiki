@@ -101,6 +101,10 @@ class ShowController extends ApplicationController {
 ```
 Then you would use this value in the view like this.
 ```html
+<?php
+//show.html.php
+?>
+
 <ol class="track-list">
     foreach ($play_list as $track) {
         <li>

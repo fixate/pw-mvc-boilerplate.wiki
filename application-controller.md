@@ -38,11 +38,11 @@ Calling this helper function in the view can be done as follow.
 ?>
 
 <ol class="artist-preperation">
-    foreach ($this->get_artist_show_preperation() as $task) {
+    <?php foreach ($this->get_artist_show_preperation() as $task): ?>
         <li>
             <?= $task ?>
         </li>
-    }
+    <?php endforeach ?>
 </ol>
 ```
 
@@ -57,7 +57,7 @@ Lets look at an example for before. We will be creating an array that is a list 
 
 class ApplicationController extends Controller {
     function before() {
-        $this->set_artist_show_preperation("Unload Van", "Setup Equipment", "Soundcheck");
+        $this->set_artist_show_preperation(array("Unload Van", "Setup Equipment", "Soundcheck"));
     }
 }
 ```

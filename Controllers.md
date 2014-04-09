@@ -35,4 +35,6 @@ There are two kind of controllers, the first is the application_controller.php a
 Lets take a look at the different type of controllers.
 * [Application Controller](/application-controller)
 * [Template specific](/template-controller)
+* [Controller Functions](/controller-functions)
+* [Controller Overrides](/controller-overrides)
 * [Contact Controller](/contact-controller)

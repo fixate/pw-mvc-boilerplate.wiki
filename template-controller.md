@@ -6,7 +6,7 @@ This page will describe how you should use a template specific controller.
 There are various ways of making the file you need. Lets look at what will happen in the terminal. The controller's name must be in the format of [template-name]_controller.php. For this example we will be working with show as the show description page of artist's.
 
 ```bash
-    $ [make-file] [processwire-install]/site/templates/controllers/show_controller.php
+$ [make-file] [processwire-install]/site/templates/controllers/show_controller.php
 ```
 
 This means that there is a template that uses mvc in processwire called show. Now we can use the controller to initialize data for the page.
@@ -48,7 +48,7 @@ An even better place to do this and prevent overriding the function would be in 
 //show_controller.php
 
 class ShowController extends ApplicationController {
-    private songs = [];
+    private $songs = [];
 
     function set_play_list($array) {
         $this->songs = $array;
@@ -106,10 +106,10 @@ Then you would use this value in the view like this.
 ?>
 
 <ol class="track-list">
-    foreach ($play_list as $track) {
+    <?php foreach ($play_list as $track): ?>
         <li>
             <?= $track ?>
         </li>
-    }
+    <?php endforeach ?>
 </ol>
 ```

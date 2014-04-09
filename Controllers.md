@@ -14,7 +14,7 @@ As part of MVC this is the 'C' that is short for controller. Controllers are use
 ###Controller Lifesycle
 * initialize
 * before
-* call
+* call index
     - render
 * after
 [Read more] on the lifecycle.

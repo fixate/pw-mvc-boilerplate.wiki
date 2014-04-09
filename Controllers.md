@@ -22,11 +22,11 @@ As part of MVC this is the 'C' that is short for controller. Controllers are use
 ###Controller Location
 If you used the [yoeman fixate generator](../../../generator-fixate-pw). Controllers are found at: 
 ```bash
-$ cd \[project-directory\]/src/site/templates/controllers/
+$ cd [project-directory]/src/site/templates/controllers/
 ```
 otherwise the directory would be:
 ```bash
-$ cd \[your-processwire-install\]/site/templates/controllers/
+$ cd [your-processwire-install]/site/templates/controllers/
 ```
 
 ###Different controllers:

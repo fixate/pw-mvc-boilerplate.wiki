@@ -14,6 +14,8 @@ Processwire has got a large amount of variables avalible from their API. But som
 * user
 * users
 
+To know what these functions mean you can read the [processwire doccumentation](http://processwire.com/api).
+
 ##Access Avalible Variables
 ```php
 <?php

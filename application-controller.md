@@ -3,7 +3,7 @@ Warning! These functions will be overridden by the functions on \[Template-name\
 
 We will be looking at an application controller containing the following code.
 ```php
-
+<?php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -17,12 +17,13 @@ class ApplicationController extends Controller {
         $this->artist_show_preperation = $value;
     }
 }
-
+?>
 ```
 
 ##Initializer
 According to the lifecyle defined on [[Controllers]] page, the initializer is run first. Here we will be adding a piece of code used by the artist page the view is loaded.
 ```php
+<?php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -30,6 +31,7 @@ class ApplicationController extends Controller {
         $this->helper('get_artist_show_preperation');
     }
 }
+?>
 ```
 Calling this helper function in the view can be done as follow.
 ```html
@@ -53,6 +55,7 @@ According to the lifecyle defined on [[Controllers]] page, the before is run sec
 
 Lets look at an example for before. We will be creating an array that is a list of jobs before artist can perform for us.
 ```php
+<?php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -60,6 +63,7 @@ class ApplicationController extends Controller {
         $this->set_artist_show_preperation(array("Unload Van", "Setup Equipment", "Soundcheck"));
     }
 }
+?>
 ```
 
 In the same way we can add a after the show variable.
@@ -72,6 +76,7 @@ For the application controller the render function is defined in the index. This
 
 The function will look as follow by standard.
 ```php
+<?php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -80,6 +85,7 @@ class ApplicationController extends Controller {
         return $this->render($this->config->page->template->name);
     }
 }
+?>
 ```
 
 ##After

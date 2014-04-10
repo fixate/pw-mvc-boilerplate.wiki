@@ -14,14 +14,17 @@ This means that there is a template that uses mvc in processwire called show. No
 ###Add the Class
 Now we must add to the file the required class name. The Controller must extend ApplicationController and The name of the class must be [template]Controller, where [template] begins with a capital letter in this instance.
 ```php
+<?php
 //show_controller.php
 
 class ShowController extends ApplicationController { }
+?>
 ```
 
 ##Initialize
 The initialize function will override the one in the class ApplicationController as it extends the class. Therefore the solution is to initialize what is required and to run the initialize function from the parent.
 ```php
+<?php
 //show_controller.php
 
 class ShowController extends ApplicationController {
@@ -40,11 +43,13 @@ class ShowController extends ApplicationController {
         $this->set_play_list($array);
     }
 }
+?>
 ```
 
 ##Before
 An even better place to do this and prevent overriding the function would be in the before function.
 ```php
+<?php
 //show_controller.php
 
 class ShowController extends ApplicationController {
@@ -59,11 +64,13 @@ class ShowController extends ApplicationController {
         $this->set_play_list($array);
     }
 }
+?>
 ```
 
 ##Index
 Index no longer has to be called index. You can now change the location where you call render to represent page_[page-name]. Lets see how that will look in php.
 ```php
+<?php
 //show_controller.php
 
 class ShowController extends ApplicationController {
@@ -75,11 +82,13 @@ class ShowController extends ApplicationController {
         //this is being overriden by page_show()
     }
 }
+?>
 ```
 
 ###Render
 In the render function an array with variables can be defined. So lets add a function that returns the tracks that will be played for tonight.
 ```php
+<?php
 //show_controller.php
 
 class ShowController extends ApplicationController {
@@ -98,6 +107,7 @@ class ShowController extends ApplicationController {
         );
     }
 }
+?>
 ```
 Then you would use this value in the view like this.
 ```html

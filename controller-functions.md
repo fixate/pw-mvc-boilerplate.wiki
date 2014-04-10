@@ -13,6 +13,7 @@ A helper is a function you can call from the view. This is an alternative to mak
 ###Application Controller Helpers
 Lets add a helper in application_controller.php.
 ```php
+<?php
 //application_controller.php
 
 class ApplicationController extends Controller {
@@ -23,13 +24,15 @@ class ApplicationController extends Controller {
     function render_media_player() {
         echo "this is a media player";
     }
+}
+?>
 ```
 
 ###Template Specific Controller Helpers
 Now artist wants his visitors to share the mediaplayer from the page show. So we want another helper for a \[template\]_controller.php type page. The following code would do this.
 ```php
+<?php
 //show_controller.php
-
 class ApplicationController extends Controller {
     function initialize() {
         parent::initialize();
@@ -40,9 +43,12 @@ class ApplicationController extends Controller {
     function render_media_player_social() {
         echo "share this";
     }
+}
+?>
 ```
 But there are better ways. Helpers can be added in before...
 ```php
+<?php
 //show_controller.php
 
 class ShowController extends ApplicationController {
@@ -53,9 +59,12 @@ class ShowController extends ApplicationController {
     function render_media_player_social() {
         echo "share this";
     }
+}
+?>
 ```
 or index/page_show
 ```php
+<?php
 //show_controller.php
 
 class ShowController extends ApplicationController {
@@ -68,6 +77,8 @@ class ShowController extends ApplicationController {
     function render_media_player_social() {
         echo "share this";
     }
+}
+?>
 ```
 
 ###Helpers In Views
@@ -90,6 +101,7 @@ As part of the mvc-boilerplate for processwire, there is a build in function tha
 
 For this example we will add a list of cd's the artist sells at a show.
 ```php
+<?php
 //show_controller.php 
 // A recommended method
 
@@ -107,6 +119,7 @@ function after () {
         }
     }
 }
+?>
 ```
 ```output
 Output :
@@ -117,6 +130,7 @@ Surrender
 
 Another example that adds to the array in a different way.
 ```php
+<?php
 //show_controller.php 
 // A recommended method
 
@@ -134,6 +148,7 @@ function after () {
         }
     }
 }
+?>
 ```
 ```output
 Output :
@@ -144,6 +159,7 @@ Surrender
 
 Another example that adds to the array in a different way. Highly unrecomended.
 ```php
+<?php
 //show_controller.php 
 // A highly unrecommended duggy method
 
@@ -159,6 +175,7 @@ function after () {
         }
     }
 }
+?>
 ```
 ```output
 Output :
@@ -171,6 +188,7 @@ As you can see show has been output. This is an issue caused by php as '0' will 
 
 A method to handle this would be to initialize a dummy key '0' and exclude 0 from output.
 ```php
+<?php
 //show_controller.php 
 
 function before () {
@@ -190,6 +208,7 @@ function after () {
         }
     }
 }
+?>
 ```
 ```output
 Output :
@@ -197,7 +216,4 @@ Paul's People
 Banner up High
 Surrender
 ```
-
-
-##
 

@@ -217,3 +217,4 @@ Banner up High
 Surrender
 ```
 
+[PREVIOUS](/template-controller.md)|[NEXT](/controller-vars.md)

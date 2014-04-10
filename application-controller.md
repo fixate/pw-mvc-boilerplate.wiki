@@ -90,3 +90,5 @@ class ApplicationController extends Controller {
 
 ##After
 According to the lifecyle defined on [[Controllers]] page, the after is run last. Here you would not typically define variables or redifine them. As the page has alreddy been output. A good example of code that would run here is javascript that would make a change to the page.
+
+* [NEXT](/template-controller.md)

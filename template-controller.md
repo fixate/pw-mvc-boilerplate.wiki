@@ -123,3 +123,5 @@ Then you would use this value in the view like this.
     <?php endforeach ?>
 </ol>
 ```
+
+[PREVIOUS](/application-controller.md)|[NEXT](/controller-functions.md)

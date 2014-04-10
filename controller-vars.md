@@ -55,3 +55,5 @@ Or you could access it directly from the view.
     <?= $page->name ?>
 </blockquote>
 ```
+
+* [PREVIOUS](/controller-functions.md)|[NEXT](/controller-overrides.md)

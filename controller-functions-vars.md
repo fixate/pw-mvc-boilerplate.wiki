@@ -1,4 +1,9 @@
 #Functions Avalable To Controllers
+Lets look at a short list for quick reference:
+* helper()
+* add_view_vars()
+* get_view_vars()
+
 ##helper()
 A helper is a function you can call from the view. This is an alternative to making a variable avalibe that is set to call the function in render's array. The best place to do this in application_controller.php would be in initialize. The reason for this is:
 * index might be overwritten by \[template\]_controller.php if it exists
@@ -79,7 +84,7 @@ Lets look at how we would now use this helper in a view.
 ```
 
 ##add_view_vars() And get_view_vars()
-As part of the mvc-boilerplate for processwire, there is a build in function that can be used to add vars for use in the controller. Lets look at some examples of how we can add these vars and how they are added to the array.
+As part of the mvc-boilerplate for processwire, there is a build in function that can be used to add vars for use in the controller. Lets look at some examples of how we can add these vars and how they are represented in the array. We will add in before and render them after for each example.
 ```php
 function before () {
     $this->add_view_vars(array('1st CD For Sale'=>'Paul'));        

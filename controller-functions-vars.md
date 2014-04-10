@@ -73,7 +73,9 @@ class ShowController extends ApplicationController {
 ###Helpers In Views
 Lets look at how we would now use this helper in a view.
 ```html
+<?php
 //show.html.php
+?>
 
 <div>
     <?= $this->render_media_player() ?>
@@ -85,7 +87,11 @@ Lets look at how we would now use this helper in a view.
 
 ##add_view_vars() And get_view_vars()
 As part of the mvc-boilerplate for processwire, there is a build in function that can be used to add vars for use in the controller. Lets look at some examples of how we can add these vars and how they are represented in the array. We will add in before and render them after for each example.
+
+For this example we will add a list of cd's the artist sells at a show.
 ```php
+//show_controller.php 
+
 function before () {
     $this->add_view_vars(array('1st CD For Sale'=>'Paul'));        
     $this->add_view_vars(array('1st CD For Sale'=>'Paul\'s People'));        
@@ -102,6 +108,32 @@ function after () {
 }
 ```
 ```output
+Output :
+Paul's People
+Banner up High
+Surrender
+```
+
+```php
+//show_controller.php 
+
+function before () {
+    $this->add_view_vars(array('1st CD For Sale', 'Paul'));        
+    $this->add_view_vars(array('1st CD For Sale', 'Paul\'s People'));        
+    $this->add_view_vars(array('2nd CD For Sale', 'Banner up High'));
+    $this->add_view_vars(array('3rd CD For Sale', 'Surrender'));   
+}
+
+function after () {
+    foreach ($this->get_view_vars() as $key => $value) {
+        if (strpos($key, 'CD For Sale') !== false) {
+            echo "<div>".$value."</div>";
+        }
+    }
+}
+```
+```output
+Output :
 Paul's People
 Banner up High
 Surrender

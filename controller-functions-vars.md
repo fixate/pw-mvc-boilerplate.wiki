@@ -65,8 +65,8 @@ class ShowController extends ApplicationController {
     }
 ```
 
-
 ###Helpers In Views
+Lets look at how we would now use this helper in a view.
 ```html
 //show.html.php
 
@@ -78,7 +78,29 @@ class ShowController extends ApplicationController {
 </div>
 ```
 
-##add_view_vars()
-##get_view_vars()
+##add_view_vars() And get_view_vars()
+As part of the mvc-boilerplate for processwire, there is a build in function that can be used to add vars for use in the controller. Lets look at some examples of how we can add these vars and how they are added to the array.
+```php
+function before () {
+    $this->add_view_vars(array('1st CD For Sale'=>'Paul'));        
+    $this->add_view_vars(array('1st CD For Sale'=>'Paul\'s People'));        
+    $this->add_view_vars(array('2nd CD For Sale'=>'Banner up High'));
+    $this->add_view_vars(array('3rd CD For Sale'=>'Surrender'));   
+}
+
+function after () {
+    foreach ($this->get_view_vars() as $key => $value) {
+        if (strpos($key, 'CD For Sale') !== false) {
+            echo "<div>".$value."</div>";
+        }
+    }
+}
+```
+```output
+Paul's People
+Banner up High
+Surrender
+```
+
 ##
 

@@ -1,3 +1,0 @@
-get_view_vars
-helper
-add_view_vars

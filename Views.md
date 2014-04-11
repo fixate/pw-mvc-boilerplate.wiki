@@ -114,7 +114,19 @@ Now we must include the partial in our mark-up.
 ```
 
 ##Assets
+Assets is a built in function to help tighten the workload in views. The assets function goes toe the location of your assets folder and gets whatever you put into the $path variable. Lets look at header and how it gets logo.svg.
+```html
+<?php
+// header.html.php
+?>
 
+<a class="logo" href="<?= $config->urls->root; ?>">
+  <svg width="100" height="100">
+    <image xlink:href="<?= $this->assets('img/logo.svg'); ?>" src="<?= $this->assets('img/logo.png'); ?>" width="100" height="100" />
+  </svg>
+</a>
+```
+The assets function is also getting the min css and js for your website when it is in production mode. This helps you to debug your javascript and css more effectively when you enable production mode.
 
 ##Helper
 The helper functions are set in controller. In essence a helper is a function defined as part of the controller class but for the purpose of being called in the view and outputting data. To define a helper it must be added to the controller. [Read more](/controller-functions.md) about that. Lets call a function that returns an array in a view.

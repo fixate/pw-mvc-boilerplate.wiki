@@ -113,13 +113,29 @@ Now we must include the partial in our mark-up.
 </div>
 ```
 
-##assets
+##Assets
 
 
-##helper
+##Helper
+The helper functions are set in controller. In essence a helper is a function defined as part of the controller class but for the purpose of being called in the view and outputting data. To define a helper it must be added to the controller. [Read more](/controller-functions.md) about that. Lets call a function that returns an array in a view.
+```html
+<?php
+// show.html.php
+?>
+<h1>
+    A list of tasks
+</h1>
+<ul>
+    <?php foreach ($this->get_artist_show_preperation() as $task): ?>
+        <li>
+            <?= $task ?>
+        </li>
+    <?php endforeach ?>
+</ul>
+```
 
 
-##spit
+##Spit
 This function is called in the application.html.php folder. What this function does is get the content of the page. The content layout is set in the views specific to the visited page.
 ```html
 <?php

@@ -4,6 +4,77 @@ What do you see... Proudly brought to you by a view. As part of the MVC boilerpl
 $ [make-file] [project-directory]/src/site/templates/view/show.html.php
 ```
 
+##Kinds of Partials
+There are three kind of views in this boilerplate.
+* Application Layout
+* Email Layout
+* Page Layout
+* Partial Layout
+
+###Application Layout
+An application layout defines the common layout elements for every page of the website. You will find this in views under layouts folder. 
+
+###Page Layout
+Defines the content layout of the page that the user is visiting. This is where you will add page specific code.
+
+###Partial Layout
+This defines a small part of the website mark-up that is reuseable.
+
+###Email Layout
+
+###View Structure
+Lets have a look at markup to show how the views are being broaght together.
+```html
+<?php 
+//application.html.php
+?>
+
+<html>
+<?= $this->partial('meta') ?>
+<body>
+    <?= $this->partial('header') ?>
+    <main>
+        <?php $this->spit();//gets the content based on template ?> 
+    </main>
+    <?= $this->partial('footer') ?>
+</body>
+</html>
+```
+Lets output show as the content.
+```html
+<?php 
+//show.html.php
+?>
+
+<blockquote>
+    This is a great consert!!
+    <?= $this->partial('media_player') ?>
+</blockquote>
+```
+With this code run it will now render to be:
+```html
+<?php 
+// browsers output
+?>
+
+<html>
+<meta>
+<body>
+    <header>
+        This is header.
+    </header>
+    <main>
+        <blockquote>
+            This is a great consert!!
+            This is a media Player.
+        </blockquote>
+    </main>
+    <footer>
+        This is footer.
+    </footer>
+</body>
+</html>
+```
 ##Conventions
 As it is a view and build for mark-up and not php we prefer to use the mark-up conventions of php.
 ```html
@@ -33,10 +104,39 @@ $ [make-file] [project-directory]/src/site/templates/view/media_player.html.php
 ```
 Now we must include the partial in our mark-up.
 ```html
+<?php
+// show.html.php
+?>
+
 <div class="media-partial">
     <?= $this->partial('media_partial'); ?>
 </div>
 ```
 
 ##assets
-##
+
+
+##helper
+
+
+##spit
+This function is called in the application.html.php folder. What this function does is get the content of the page. The content layout is set in the views specific to the visited page.
+```html
+<?php
+// application.html.php
+?>
+
+<main class="area-content" role="main">
+        <?php $this->spit(); ?>
+</main><!-- .area-content -->
+```
+The spit function above would output the page visited. So lets say the user visited show then the following markup will be output.
+```html
+<?php
+// show.html.php
+?>
+
+<div>
+    This is the show.html.php's markup
+</div>
+```

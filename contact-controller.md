@@ -1,5 +1,5 @@
 #Contact Controller
-This controller implements the module InputField that can be found in the wire folder under modules of your processwire install.
+This controller implements the module InputField that can be found in the wire folder under modules of your processwire install. This is part of processwire and the reason for it being applyed in this way and not in a way where you configure the module is so you dont override that code and hinder its reuseability.
 ```bash
 $ cd [processwire-install]/wire/module/Inputfield
 ```
@@ -74,6 +74,27 @@ function get_contact_form() {
 }
 ?>
 ```
+Now that it has been added it is time to sanitize the field. A list of sweet sanitizers can be found in the process wire documentation [here](http://processwire.com/api/variables/sanitizer/). It is also simple to implement. You will find a list of sanitizers being called lower in the get_contact_form() function. Lets show you how.
+```php
+<?php
+// contact_controller.php
+
+/* 
+ * It is vital for the check error to be done before you can
+ * sanitize the inputs. To find the proper place to add the
+ * code insert "// sanitise inputs" into your IDE's search function
+ */
+if($form->getErrors()) {
+                $output = $form->render();
+} else {
+    // sanitise inputs
+    $sender_name = $sanitizer->text($input->post->name);
+    //more code
+}
+?>
+```
+Fields like dropdowns does not need to be sanitized but they should be checked for exsistance, like all fields that are user dependant should be.
+
 
 
 [PREVIOUS](/controller-overrides.md)

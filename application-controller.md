@@ -1,5 +1,5 @@
 #Application Controller
-Warning! These functions will be overridden by the functions on \[Template-name\]_controller.php. [Read more](/controller-overrides.md) on handeling overrides.
+Warning! These functions will be overridden by the functions on \[Template-name\]_controller.php. [[Read more|controller-overrides]] on handeling overrides.
 
 We will be looking at an application controller containing the following code.
 ```php
@@ -91,4 +91,4 @@ class ApplicationController extends Controller {
 ##After
 According to the life cycle defined on [[Controllers]] page, the after is run last. Here you would not typically define variables or redefine them. A good example of code that would run here is javascript that would make a change to the page.
 
-[[Controllers]]\$#9098[[NEXT|template-controller.md]]
+[[Controllers]]\$#9098[[NEXT|template-controller]]

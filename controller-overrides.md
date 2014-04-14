@@ -43,4 +43,4 @@ In the case of index you would want to override the fallback in almost all cases
 ###before and after
 Before and after functions are best used for controllers that are page specific or as also commonly referenced lower level controllers. But as always there is a workaround as shown above.
 
-[[PREVIOUS|controller-vars.md]]\$#9098[[NEXT|contact-controller.md]]
+[[PREVIOUS|controller-vars]]\$#9098[[NEXT|contact-controller]]

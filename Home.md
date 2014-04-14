@@ -3,7 +3,7 @@ A rails inspired processwire MVC boilerplate.
 
 ## Overview
 First and foremost a boilerplate is a template that is stripped bare of all style and customization decitions to enable maximized customization and equiped with most commonly used code that implements the CMS to enable rapid websites development.
-The boilerplate can be found in these locations. If you used the [yoeman fixate generator](../../../generator-fixate-pw). The boilerplate can be found at: 
+The boilerplate can be found in these locations. If you used the [yoeman fixate generator](../../generator-fixate-pw). The boilerplate can be found at: 
 ```bash
 $ cd [project-directory]/src/site/templates/
 ```

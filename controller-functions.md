@@ -1,11 +1,11 @@
-#Functions Avalable To Controllers
+#Functions Available To Controllers
 Lets look at a short list for quick reference:
 * helper()
 * add_view_vars()
 * get_view_vars()
 
 ##helper()
-A helper is a function you can call from the view. This is an alternative to making a variable avalibe that is set to call the function in render's array. The best place to do this in application_controller.php would be in initialize. The reason for this is:
+A helper is a function you can call from the view. This is an alternative to making a variable available that is set to call the function in renders array. The best place to do this in application_controller.php would be in initialize. The reason for this is:
 * index might be overwritten by \[template\]_controller.php if it exists
 * before is commonly used in a page specific controller as \[template\]_controller.php
 * after is not logical as it is at the end of the cycle
@@ -157,7 +157,7 @@ Banner up High
 Surrender
 ```
 
-Another example that adds to the array in a different way. Highly unrecomended.
+Another example that adds to the array in a different way. Not recommended.
 ```php
 <?php
 //show_controller.php 
@@ -184,7 +184,7 @@ Paul's People
 Banner up High
 Surrender
 ```
-As you can see show has been output. This is an issue caused by php as '0' will output the first value in the array along with any key 0. There are two solutions to this. Otherwise this will not be a sucgested method as it can break any search for '0' or first. (Although you will not know for certain)
+As you can see show has been output. This is an issue caused by php as '0' will output the first value in the array along with any key 0. There are two solutions to this. Otherwise this will not be a suggested method as it can break any search for '0' or first. (Although you will not know for certain)
 
 A method to handle this would be to initialize a dummy key '0' and exclude 0 from output.
 ```php

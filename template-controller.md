@@ -1,4 +1,4 @@
-#Template Spesific Controller
+#Template Specific Controller
 This page will describe how you should use a template specific controller. 
 
 ##Creating a Controller
@@ -59,7 +59,7 @@ class ShowController extends ApplicationController {
         $this->songs = $array;
     }
     
-    funtion before() {
+    function before() {
         $array = ['Track_1', 'Track_2', 'Track_3', 'Track_4'];
         $this->set_play_list($array);
     }
@@ -79,7 +79,7 @@ class ShowController extends ApplicationController {
     }
 
     function index() {
-        //this is being overriden by page_show()
+        //this is being overridden by page_show()
     }
 }
 ?>
@@ -102,7 +102,7 @@ class ShowController extends ApplicationController {
         return $this->render(
             array(
               'play_list' => $this->get_play_list(),
-              //add another one seperate with ','
+              //add another one separate with ','
             )
         );
     }

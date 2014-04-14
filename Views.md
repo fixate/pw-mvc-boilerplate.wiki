@@ -1,5 +1,5 @@
 #Views
-What do you see... Proudly brought to you by a view. As part of the MVC boilerplate the most esthetically pleasing part is the View. This is where you define the style the user will see every time he or she visits your website. Ipso Facto the mark-up. A view is a instance of a controller class. Therefore a user will not see anythig if there is no view for a controller. So lets make a view for show_controller.php.
+What do you see... Proudly brought to you by a view. As part of the MVC boilerplate the most aesthetically pleasing part is the View. This is where you define the style the user will see every time he or she visits your website. Ipso Facto the mark-up. A view is a instance of a controller class. Therefore a user will not see anything if there is no view for a controller. So lets make a view for show_controller.php.
 ```bash
 $ [make-file] [project-directory]/src/site/templates/view/show.html.php
 ```
@@ -18,12 +18,12 @@ An application layout defines the common layout elements for every page of the w
 Defines the content layout of the page that the user is visiting. This is where you will add page specific code.
 
 ###Partial Layout
-This defines a small part of the website mark-up that is reuseable.
+This defines a small part of the website mark-up that is reusable.
 
 ###Email Layout
 
 ###View Structure
-Lets have a look at markup to show how the views are being broaght together.
+Lets have a look at mark-up to show how the views are being brought together.
 ```html
 <?php 
 //application.html.php
@@ -47,7 +47,7 @@ Lets output show as the content.
 ?>
 
 <blockquote>
-    This is a great consert!!
+    This is a great concert!!
     <?= $this->partial('media_player') ?>
 </blockquote>
 ```
@@ -65,7 +65,7 @@ With this code run it will now render to be:
     </header>
     <main>
         <blockquote>
-            This is a great consert!!
+            This is a great concert!!
             This is a media Player.
         </blockquote>
     </main>

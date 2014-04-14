@@ -5,19 +5,19 @@
 As part of MVC this is the 'C' that is short for controller. Controllers are used to initialize any data that the front end developer might need. This data can either be made available in a function or in a variable that calls a function. We will be having a look at both of these methods and how they fit into the controller life cycle.
 
 ##Controller Information
-###Reasons to seperate code from views:
+###Reasons to separate code from views:
 * Add the data used within separate a place from mark-up.
 * Keep views code concise and mark-up focused.
 * Keep view code small and easy to maintain.
 * Prevent copying of code by making functions available to views that need them. 
 
-###Controller Lifesycle
+###Controller Life cycle
 * initialize
 * before
 * call index
     - render
 * after
-[Read more] on the lifecycle.
+[Read more] on the life cycle.
 
 ###Controller Location
 If you used the [yoeman fixate generator](../../../generator-fixate-pw). Controllers are found at: 

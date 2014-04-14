@@ -48,10 +48,10 @@ Calling this helper function in the view can be done as follow.
 </ol>
 ```
 
-This is an example of what can be done in the initialize function. Be carefull of overriding this as it is not actually supposed to be used in a \[Template-name\]_controller.php.
+This is an example of what can be done in the initialize function. Be careful of overriding this as it is not actually supposed to be used in a \[Template-name\]_controller.php.
 
 ##Before
-According to the lifecyle defined on [[Controllers]] page, the before is run second. This is the place where any desired functions can be added to run before render is run. Now let us
+According to the life cycle defined on [[Controllers]] page, the before is run second. This is the place where any desired functions can be added to run before render is run. Now let us
 
 Lets look at an example for before. We will be creating an array that is a list of jobs before artist can perform for us.
 ```php
@@ -69,12 +69,12 @@ class ApplicationController extends Controller {
 In the same way we can add a after the show variable.
 
 ##index
-According to the lifecyle defined on [[Controllers]] page, the index is run third. The function is run by the boilerplate and does not need you to code much.
+According to the life cycle defined on [[Controllers]] page, the index is run third. The function is run by the boilerplate and does not need you to code much.
 
 ###Render
-For the application controller the render function is defined in the index. This is the fallback for any page's render function. Therefore you dont need to define a index function for each page's controller.
+For the application controller the render function is defined in the index. This is the fallback for any page's render function. Therefore you don’t need to define a index function for each page's controller.
 
-The function will look as follow by standard.
+The standard render function will look like the following.
 ```php
 <?php
 //application_controller.php
@@ -89,6 +89,6 @@ class ApplicationController extends Controller {
 ```
 
 ##After
-According to the lifecyle defined on [[Controllers]] page, the after is run last. Here you would not typically define variables or redifine them. As the page has alreddy been output. A good example of code that would run here is javascript that would make a change to the page.
+According to the life cycle defined on [[Controllers]] page, the after is run last. Here you would not typically define variables or redefine them. As the page has already been output. A good example of code that would run here is javascript that would make a change to the page.
 
 [[Controllers]][NEXT](/template-controller.md)

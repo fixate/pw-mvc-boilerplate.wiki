@@ -1,5 +1,5 @@
 #Contact Controller
-This controller implements the module InputField that can be found in the wire folder under modules of your processwire install. This is part of processwire and the reason for it being applyed in this way and not in a way where you configure the module is so you dont override that code and hinder its reuseability.
+This controller implements the module InputField that can be found in the wire folder under modules of your processwire install. This is part of processwire and the reason for it being applied in this way and not in a way where you configure the module is so you don't override that code and hinder its reuse ability.
 ```bash
 $ cd [processwire-install]/wire/module/Inputfield
 ```
@@ -57,7 +57,7 @@ function get_contact_form() {
 }
 ?>
 ```
-Now that the field has been defined we must add attributes for markup.
+Now that the field has been defined we must add attributes for mark-up.
 ```php
 <?php
 //contact_controller.php
@@ -93,7 +93,7 @@ if($form->getErrors()) {
 }
 ?>
 ```
-Fields like dropdowns does not need to be sanitized but they should be checked for exsistance, like all fields that are user dependant should be.
+Fields like dropdowns does not need to be sanitized but they should be checked for existence, like all fields that are user dependant should be.
 
 
 

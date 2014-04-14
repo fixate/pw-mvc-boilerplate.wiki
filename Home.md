@@ -16,9 +16,12 @@ $ cd [your-processwire-install]/site/templates/
 Read this area to learn how to use functions that are avalible in the boilerplate.
 
 * [[Controllers]]
-    - [Application Controller](/application-controller)
-    - [Template Controller](/template-controller)
-    - [Contact Controller](/contact-controller)
+    - [[Application Controller|application-controller]]
+    - [[Template specific|template-controller]]
+    - [[Controller Functions|controller-functions]]
+    - [[Controller Variables|controller-vars]]
+    - [[Controller Overrides|controller-overrides]]
+    - [[Contact Controller|contact-controller]]
 * [[Views]]
 * [[Bower Integration]]
 * [[SEO]]

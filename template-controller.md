@@ -124,4 +124,4 @@ Then you would use this value in the view like this.
 </ol>
 ```
 
-[[PREVIOUS|application-controller]]\$#9098[[NEXT|controller-functions]]
+[[PREVIOUS|application-controller]]♦[[NEXT|controller-functions]]

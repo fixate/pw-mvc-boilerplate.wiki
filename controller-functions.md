@@ -5,7 +5,7 @@ Lets look at a short list for quick reference:
 * get_view_vars()
 
 ##helper()
-A helper is a function you can call from the view. This is an alternative to making a variable available that is set to call the function in renders array. The best place to do this in application_controller.php would be in initialize. The reason for this is:
+A helper is a function you can call from the view. This is an alternative to making a variable available that is set to call the function in renders array. The best place to do this in application\_controller.php would be in initialize. The reason for this is:
 * index might be overwritten by \[template\]_controller.php if it exists
 * before is commonly used in a page specific controller as \[template\]_controller.php
 * after is not logical as it is at the end of the cycle

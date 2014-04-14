@@ -56,4 +56,4 @@ Or you could access it directly from the view.
 </blockquote>
 ```
 
-[[PREVIOUS|controller-functions]]♦[[NEXT|controller-overrides]]
+[[PREVIOUS|controller-functions]] ♦ [[NEXT|controller-overrides]]

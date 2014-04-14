@@ -217,4 +217,4 @@ Banner up High
 Surrender
 ```
 
-[[PREVIOUS|template-controller]]♦[[NEXT|controller-vars]]
+[[PREVIOUS|template-controller]] ♦ [[NEXT|controller-vars]]

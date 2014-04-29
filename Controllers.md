@@ -18,7 +18,7 @@ As part of MVC this is the 'C' that is short for controller. Controllers are use
 [Read more] on the life cycle.
 
 ###Controller Location
-If you used the [yoeman fixate generator](../../../generator-fixate-pw). Controllers are found at: 
+If you used the [yeoman fixate generator](../../../generator-fixate-pw). Controllers are found at: 
 ```bash
 $ cd [project-directory]/src/site/templates/controllers/
 ```

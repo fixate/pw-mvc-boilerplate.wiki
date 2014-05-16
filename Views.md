@@ -4,7 +4,7 @@ What do you see... Proudly brought to you by a view. As part of the MVC boilerpl
 $ [make-file] [project-directory]/src/site/templates/view/show.html.php
 ```
 
-##Kinds of Partials
+##Types of Partials
 There are three kind of views in this boilerplate.
 * Application Layout
 * Email Layout

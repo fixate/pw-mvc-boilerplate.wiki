@@ -1,6 +1,7 @@
 #Overrides in the controller
 ```
-This is a more in depth explanation why certain code gets overridden and how you should handle it.
+This is a more in depth explanation why certain code gets overridden 
+and how you should handle it.
 ```
 ##Reasons for Overrides
 ###Functions being overwritten

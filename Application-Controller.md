@@ -6,28 +6,28 @@ We will be looking at an application controller containing the following code.
 //application_controller.php
 
 class ApplicationController extends Controller {
-    private $artist_show_preperation = [];
+    private $artist_show_preparation = [];
 
-    function get_artist_show_preperation() {
-        return $this->artist_show_preperation;
+    function get_artist_show_preparation() {
+        return $this->artist_show_praperation;
     }
 
-    function set_artist_show_preperation($value) {
-        $this->artist_show_preperation = $value;
+    function set_artist_show_preparation($value) {
+        $this->artist_show_preparation = $value;
     }
 }
 ?>
 ```
 
 ##Initializer
-According to the lifecyle defined on [[Controllers]] page, the initializer is run first. Here we will be adding a piece of code used by the artist page the view is loaded.
+According to the lifecycle defined on [[Controllers]] page, the initializer is run first. Here we will be adding a piece of code used by the artist page the view is loaded.
 ```php
 <?php
 //application_controller.php
 
 class ApplicationController extends Controller {
     function initialize() {
-        $this->helper('get_artist_show_preperation');
+        $this->helper('get_artist_show_preparation');
     }
 }
 ?>
@@ -38,8 +38,8 @@ Calling this helper function in the view can be done as follow.
 //show.html.php
 ?>
 
-<ol class="artist-preperation">
-    <?php foreach ($this->get_artist_show_preperation() as $task): ?>
+<ol class="artist-preparation">
+    <?php foreach ($this->get_artist_show_preparation() as $task): ?>
         <li>
             <?= $task ?>
         </li>
@@ -59,7 +59,7 @@ Lets look at an example for before. We will be creating an array that is a list 
 
 class ApplicationController extends Controller {
     function before() {
-        $this->set_artist_show_preperation(array("Unload Van", "Setup Equipment", "Soundcheck"));
+        $this->set_artist_show_preparation(array("Unload Van", "Setup Equipment", "Soundcheck"));
     }
 }
 ?>

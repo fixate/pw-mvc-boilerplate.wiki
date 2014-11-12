@@ -1,4 +1,4 @@
-Warning! These functions will be overridden by the functions on \[Template-name\]_controller.php. [[Read more|Controller-Overrides]] on handeling overrides.
+Warning! These functions will be overridden by the functions on \[Template-name\]_controller.php. [[Read more|Controller-Overrides]] on handling overrides.
 
 We will be looking at an application controller containing the following code.
 ```php
@@ -9,7 +9,7 @@ class ApplicationController extends Controller {
     private $artist_show_preparation = [];
 
     function get_artist_show_preparation() {
-        return $this->artist_show_praperation;
+        return $this->artist_show_preparation;
     }
 
     function set_artist_show_preparation($value) {
@@ -43,7 +43,7 @@ Calling this helper function in the view can be done as follow.
         <li>
             <?= $task ?>
         </li>
-    <?php endforeach ?>
+    <?php endforeach; ?>
 </ol>
 ```
 

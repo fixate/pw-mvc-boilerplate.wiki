@@ -1,5 +1,6 @@
 #Contact Controller
-This controller implements the module InputField that can be found in the wire folder under modules of your processwire install. This is part of processwire and the reason for it being applied in this way and not in a way where you configure the module is so you don't override that code and hinder its reuse ability.
+This controller implements the module InputField that can be found in the wire folder under modules of your processwire install. This is part of processwire and the reason for it being applied in this way and not in a way where you configure the module is so you don't override that code and hinder its reusability.
+
 ```bash
 $ cd [processwire-install]/wire/module/Inputfield
 ```
